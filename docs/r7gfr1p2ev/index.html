@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mistrz Przyrządów — twój dostęp</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Manrope',system-ui,sans-serif;background:#f4efe4;color:#16191c;min-height:100vh}
+.hero{background:#14181c;padding:40px 20px 32px;text-align:center}
+.badge{display:inline-block;background:rgba(255,194,26,.15);border:1px solid rgba(255,194,26,.4);color:#ffc21a;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 16px;border-radius:20px;margin-bottom:14px}
+.hero h1{font-size:clamp(20px,4.5vw,30px);font-weight:800;color:#fff;line-height:1.3;margin-bottom:8px}
+.hero p{font-size:13px;color:rgba(255,255,255,.65);line-height:1.6;max-width:460px;margin:0 auto}
+.main{max-width:640px;margin:0 auto;padding:28px 16px 60px}
+.section-title{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8a7f72;margin:28px 0 14px}
+.card{background:#fff;border-radius:14px;padding:20px 22px;margin-bottom:12px;border:1.5px solid #e1d9c8;display:flex;align-items:center;gap:16px}
+.card-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;background:#14181c}
+.card-info{flex:1;min-width:0}
+.card-label{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#a09080;margin-bottom:4px}
+.card-title{font-size:14px;font-weight:700;color:#16191c;line-height:1.3;margin-bottom:4px}
+.card-desc{font-size:12px;color:#8a7f72;line-height:1.5;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:7px;background:#ffc21a;color:#1a1400;text-decoration:none;font-size:12px;font-weight:800;padding:9px 20px;border-radius:30px;letter-spacing:.02em;transition:background .15s}
+.btn:hover{background:#c99300}
+.btn-outline{background:transparent;border:1.5px solid #ffc21a;color:#ffc21a}
+.btn-outline:hover{background:#ffc21a;color:#1a1400}
+.btn svg{width:14px;height:14px;flex-shrink:0}
+.note{background:#fff8e6;border:1.5px solid #ffe07a;border-radius:10px;padding:14px 18px;margin-top:28px;font-size:12px;color:#665000;line-height:1.6}
+.note strong{color:#3d2f00}
+footer{text-align:center;padding:20px;font-size:11px;color:#a09080}
+
+/* Bonus badge */
+.card-icon.b1{background:#1a2a1a}
+.card-icon.b2{background:#1a1a2a}
+.card-icon.b3{background:#2a1a1a}
+.card-icon.b4{background:#1a2a2a}
+.card-icon.b5{background:#2a1a2a}
+.card-icon.b6{background:#2a2a1a}
+.card-icon.b7{background:#1a2010}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge">Zakup potwierdzony</div>
+  <h1>Mistrz Przyrządów<br>80 Planów na Przyrządy Warsztatowe</h1>
+  <p>Dziękujemy za zakup! Poniżej znajdziesz bezpośrednie linki do pobrania swoich plików.</p>
+</div>
+<div class="main">
+  <div class="section-title">Produkt główny</div>
+
+  <div class="card">
+    <div class="card-icon">📐</div>
+    <div class="card-info">
+      <div class="card-label">Produkt główny</div>
+      <div class="card-title">Mistrz Przyrządów — 80 Planów na Przyrządy Warsztatowe</div>
+      <div class="card-desc">16 stron · Wszystkie 80 przyrządów z opisem, wymiarami w mm, narzędziami i poziomem trudności</div>
+      <a class="btn" href="principal-80-planow.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF (16 stron)
+      </a>
+    </div>
+  </div>
+
+  <div class="section-title">Twoje bonusy (7 bonusów)</div>
+
+<!-- PENDIENTE B1-B6: descomentar cuando existan los PDFs
+  <div class="card">
+    <div class="card-icon b1">🛒</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B1</div>
+      <div class="card-title">Projekty, które się sprzedają</div>
+      <div class="card-desc">12 projektów do wykonania i sprzedaży · Od deski do krojenia po szkatułkę · Gdzie i za ile sprzedać</div>
+      <a class="btn" href="bonus-b1-projekty-ktore-sie-sprzedaja.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-icon b2">🔧</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B2</div>
+      <div class="card-title">Przewodnik po frezach</div>
+      <div class="card-desc">16 frezów do frezarki górnowrzecionowej · Profile i szkice · Tabela obrotów i zastosowań</div>
+      <a class="btn" href="bonus-b2-przewodnik-po-frezach.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-icon b3">🔗</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B3</div>
+      <div class="card-title">Połączenia kołkowe — przewodnik</div>
+      <div class="card-desc">Tabela wymiarów · Krok po kroku · Najczęstsze błędy i jak je naprawić</div>
+      <a class="btn" href="bonus-b3-polaczenia-kolkowe.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-icon b4">🌲</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B4</div>
+      <div class="card-title">Jak mądrze kupować drewno i okucia</div>
+      <div class="card-desc">Gatunki drewna · Jak czytać wilgotność i wady · Gdzie kupować · Co zawsze mieć w zapasie</div>
+      <a class="btn" href="bonus-b4-kupowanie-drewna-i-okuc.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-icon b5">🛡</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B5</div>
+      <div class="card-title">Bezpieczeństwo w warsztacie</div>
+      <div class="card-desc">Odrzut · Środki ochrony · Bezpieczeństwo elektryczne · Pierwsza pomoc przy wypadku</div>
+      <a class="btn" href="bonus-b5-bezpieczenstwo-w-warsztacie.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-icon b6">⚙️</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B6</div>
+      <div class="card-title">Ustawienie maszyn i planowanie warsztatu</div>
+      <div class="card-desc">Pilarka tarczowa · Frezarka górnowrzecionowa · Wiertarka stołowa (kolumnowa) · Plan warsztatu w garażu</div>
+      <a class="btn" href="bonus-b6-ustawienie-maszyn.pdf" download>
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 12l-4-4h2.5V3h3v5H12L8 12zm-5 2h10v-1.5H3V14z"/></svg>
+        Pobierz PDF
+      </a>
+    </div>
+  </div>
+-->
+  <div class="card">
+    <div class="card-icon b7">🧮</div>
+    <div class="card-info">
+      <div class="card-label">Bonus B7 — Narzędzie interaktywne</div>
+      <div class="card-title">Kalkulator cięcia</div>
+      <div class="card-desc">Optymalizacja odpadu · Liczba elementów z płyty · Długość przy nachyleniu · Połączenia kołkowe — kalkulator online</div>
+      <a class="btn btn-outline" href="kalkulator-ciecia.html" target="_blank">
+        <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8.5 1a6.5 6.5 0 110 13A6.5 6.5 0 018.5 1zM8 4v4.5l3 1.5-.5 1-3.5-1.75V4H8z"/></svg>
+        Otwórz kalkulator
+      </a>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Twój dożywotni dostęp.</strong> Zapisz ten link — za każdym razem, gdy tu wrócisz, znajdziesz swoje pliki do pobrania.
+  </div>
+</div>
+<footer>Mistrz Przyrządów · Treść cyfrowa, jednorazowa płatność</footer>
+</body>
+</html>
